@@ -1,5 +1,7 @@
 # NovaCut Studio · Web de peluquería y barbería
 
+![Captura de la web de NovaCut Studio](captura.png)
+
 Web de una peluquería ficticia, **NovaCut Studio** (Alcalá de Henares), creada como caso práctico de mi formación en publicación de páginas web e inteligencia artificial aplicada a la empresa. Los datos del negocio (dirección, teléfono, redes) son de ejemplo.
 
 ## Qué incluye
@@ -22,9 +24,12 @@ styles.css    estilos (variables CSS, diseño adaptable)
 script.js     menú móvil y botón de música
 music.mp3     música de fondo
 novacut-icon* favicons
+captura.png  captura para este README
 ```
 
 ## Cómo verlo
+
+Demo: https://sergiofa19.github.io/proyecto-digitalizate/
 
 Abre `index.html` en el navegador, o publícalo con GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root).
 
