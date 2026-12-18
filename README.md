@@ -31,7 +31,7 @@ captura.jpg  captura para este README
 
 Demo: https://sergiofa19.github.io/proyecto-digitalizate/
 
-Abre `index.html` en el navegador, o publícalo con GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root).
+
 
 ## Créditos
 
