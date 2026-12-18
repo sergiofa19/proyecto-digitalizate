@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NovaCut Studio — Peluquería &amp; Barbería</title>
 <meta name="description" content="NovaCut Studio, peluquería y barbería en Alcalá de Henares. Cortes modernos, coloración profesional y tratamientos capilares.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NovaCut Studio — Peluquería &amp; Barbería">
+<meta property="og:description" content="NovaCut Studio, peluquería y barbería en Alcalá de Henares. Cortes modernos, coloración profesional y tratamientos capilares.">
 <link rel="icon" href="novacut-icon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="novacut-icon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="novacut-icon-16.png">
@@ -17,10 +20,10 @@
 <body>
 
 <!-- Reproductor de música de fondo -->
-<audio id="bg-audio" src="music.mp3" loop preload="auto"></audio>
-<button id="music-toggle" aria-label="Pausar música de fondo" aria-pressed="true">
+<audio id="bg-audio" src="music.mp3" loop preload="none"></audio>
+<button id="music-toggle" class="paused" aria-label="Reproducir música de fondo" aria-pressed="false">
   <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-  <span class="music-label">Sonido</span>
+  <span class="music-label">Música</span>
 </button>
 
 <header class="site-header">
